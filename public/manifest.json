@@ -1,0 +1,9 @@
+// public/manifest.json (basic)
+{
+  "short_name": "TrendyWear",
+  "name": "TrendyWear Fashion Store",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#E6E6FA",
+  "background_color": "#ffffff"
+}
